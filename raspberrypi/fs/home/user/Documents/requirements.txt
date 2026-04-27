@@ -1,0 +1,4 @@
+pillow
+opencv-python
+gpiozero
+rpi-gpio
