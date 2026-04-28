@@ -59,7 +59,7 @@ python3 ./main.py --image grace_hopper.jpg
 
 Imagenes del armado:
 
-<img src="assembly-1.jpeg" height="500px"/> <img src="assembly-2.jpeg" height="500px"/> <img src="assembly-3.jpeg" height="500px"/> 
+<img src="assembly-1.jpeg" width="200px"/> <img src="assembly-2.jpeg" width="200px"/> <img src="assembly-3.jpeg" width="200px"/> 
 
 1. Verificar la conexión mecánica de la cámara 
 1. Conectar tierra y 5V de los motores a pines de tierra y 5V en la RPi Zero https://pinout.xyz/ 
