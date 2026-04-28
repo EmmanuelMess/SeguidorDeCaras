@@ -26,7 +26,7 @@ Un seguidor de caras muy simple, usando una Raspberry Pi Zero.
 
 1. Flashear la tarjeta microSD usando el [Raspberry Pi Imager](https://www.raspberrypi.com/documentation/computers/getting-started.html#imager-install) con Raspberry OS **legacy** (ver https://github.com/raspberrypi/linux/issues/5737)
 1. Conectar el cable "USB OTG" a la placa (los dos USB de la placa no son iguales, usar el que es USB y no PWR), conectar cable micro USB macho a USB-A hembra al HUB USB 3.0, conectar al HUB USB 3.0 teclado, mouse y cargador de celular (usar el cable USB-A a USB-A si es necesario)
-1. Para que la placa funcione correctamente cambiar la línea `dtoverlay=dwc2,dr_mode=peripheral` por `dtoverlay=dwc2,dr_mode=host` (si no existe, agregarla en debajo de \[all\]) en el archivo `config.txt` en la microSD
+1. Para que la placa funcione correctamente cambiar la línea `dtoverlay=dwc2,dr_mode=peripheral` por `dtoverlay=dwc2,dr_mode=host` (si no existe, agregarla en debajo de \[all\]) en el archivo `config.txt` en la microSD. Luego agregar `modules-load=dwc2,g_ether` luego de `rootwait` en cmdline.txt. Los archivos `cmdline.txt` y `config.txt` de referencia están disponibles en la carpeta `raspberrypi/microSD`
 1. Conectar el monitor usando el cable miniHDMI a HDMI
 1. Pasar los archivos en "raspberry pi/fs/home/user" a la carpeta de usuario en la RPi Zero usando el pendrive USB
 1. Apagar el salvapantallas:
