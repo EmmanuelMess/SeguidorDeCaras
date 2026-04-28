@@ -67,3 +67,9 @@ Imagenes del armado:
 1. Conectar el control del motor del ángulo vertical al pin 13 de la RPi Zero, ver https://pinout.xyz/pinout/pin13_gpio27/
 1. Calibrar los motores
 1. Reiniciar la placa
+
+## La red neuronal
+
+La red para este proyecto es [YOLOv6 optimized for microsecond face detection](https://www.kaggle.com/code/emmanuelmess/yolov6-optimized-for-microsecond-face-detection). El archivo de salida relevante es `best_integer_quant.tflite.
+
+Tener en cuenta que la inferencia tiene que estar en el orden de ~100μs en la GPU P100 de Kaggle para que el bucle de trabajo en la RPi Zero sea de 1s.
